@@ -58,9 +58,7 @@ report that similarity alongside the prediction.
 ![applicability domain](figures/figure_3_applicability_domain.png)
 
 ## What I found
-
-Write your paragraph here, between the triple quotes. Replace this text completely.
-
+My model predicts EGFR inhibition from structure Only. Through the split it reaches R2 0.70 but the total scaffolds score falls to 0.31 and the second number is the one I would Quote to a medicinal chemist because it answer whether the model can say anything useful concerning a series it has not already seen. Firstly, I would not use the model to decide whether a compound is 30 nM or 80 nM. Secondly, I would not use the model on molecules that share no scaffold with the training set because the error plot shows the predictions decay badly.
 ## Limitations
 
 The measurements come from many different papers and laboratories, and the same
